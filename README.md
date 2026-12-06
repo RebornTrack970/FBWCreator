@@ -1,4 +1,4 @@
-# FBW Creator — Visual Mod Maker for Fractal Block World
+# FBW Creator - Visual Mod Maker for Fractal Block World
 
 An MCreator-style visual mod studio for **Fractal Block World (FBW)** that runs 100% client-side in your browser — zero build step, zero external dependencies, and ready to host directly on **GitHub Pages**.
 
@@ -14,13 +14,6 @@ An MCreator-style visual mod studio for **Fractal Block World (FBW)** that runs 
 - **3D Mesh Studio**: Procedural `.OBJ` generator (Cube, Crystal, Pyramid, Octahedron, Sphere, Cylinder, Torus, Pillar, Pedestal, Star, Spiked Orb, Hex Prism), `.OBJ` uploader, and live drag-to-orbit 3D viewport.
 - **Complete Vanilla FBW Asset Catalog**: Searchable pickers for 972 vanilla textures, 381 vanilla meshes, 182 vanilla sounds, 33 projectiles, and 219 bents from `base` + `xar`.
 - **One-Click `.ZIP` Mod Export**: Automatically generates valid `BasicEnts/cached_lua_scripts.dat`, `MovingEnts/cached_lua_scripts.dat`, and `EnvRects/cached_lua_scripts.dat` required by FBW user packages!
-
-## Host on GitHub Pages in 30 Seconds
-
-1. Create a new GitHub repository and upload/push all files inside `fbw-mod-creator/` to the repository root (`index.html`, `styles.css`, `.nojekyll`, `js/`).
-2. On GitHub, go to **Settings → Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch** → Branch: `main`, Folder: `/ (root)` → **Save**.
-4. Visit `https://<your-username>.github.io/<your-repo>/`!
 
 ## Install an Exported Mod in Fractal Block World
 
