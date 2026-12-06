@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FBW Creator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="brand">
+          <svg class="brand-mark" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="2" y="2" width="14" height="14"/>
+            <rect x="5.5" y="5.5" width="7" height="7"/>
+          </svg>
+          <span class="brand-title">FBW Creator</span>
+        </div>
+        <div class="vsep"></div>
+        <div class="workspace-id" title="Click to rename mod">
+          <input type="text" id="hdr-mod-name" class="hdr-name-input" value="My FBW Mod" aria-label="Mod name" spellcheck="false" />
+          <button type="button" class="ws-meta-btn" id="hdr-mod-id" title="Open Mod Settings">my_fbw_mod / xar</button>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button type="button" class="btn btn-primary" id="btn-new-element">+ New Element</button>
+        <div class="vsep"></div>
+        <button type="button" class="btn" id="btn-templates">New Project</button>
+        <label class="btn" title="Open .fbwmod.json">
+          Open JSON
+          <input type="file" id="input-load-json" accept=".json" hidden />
+        </label>
+        <button type="button" class="btn" id="btn-save-json">Save JSON</button>
+        <div class="vsep"></div>
+        <button type="button" class="btn btn-export" id="btn-export-zip">Export .ZIP</button>
+        <button type="button" class="btn btn-icon-txt" id="btn-help" title="Install &amp; GitHub Pages instructions">Help</button>
+      </div>
+    </header>
+
+    <div class="ide-body">
+      <aside class="sidebar">
+        <div class="nav-group">
+          <div class="nav-label">Workspace</div>
+          <button type="button" class="nav-item active" data-nav="workspace">
+            <span class="nav-lhs" data-ico="block">Mod Elements</span>
+            <span class="nav-count" id="cnt-elements">0</span>
+          </button>
+          <button type="button" class="nav-item" data-nav="globals">
+            <span class="nav-lhs" data-ico="globals">Globals</span>
+            <span class="nav-count" id="cnt-globals">0</span>
+          </button>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-label">Resources</div>
+          <button type="button" class="nav-item" data-nav="textures">
+            <span class="nav-lhs" data-ico="texture">Textures</span>
+            <span class="nav-count" id="cnt-textures">0</span>
+          </button>
+          <button type="button" class="nav-item" data-nav="meshes">
+            <span class="nav-lhs" data-ico="mesh">Meshes (.obj)</span>
+            <span class="nav-count" id="cnt-meshes">0</span>
+          </button>
+          <button type="button" class="nav-item" data-nav="sounds">
+            <span class="nav-lhs" data-ico="sound">Sounds (.ogg)</span>
+            <span class="nav-count" id="cnt-sounds">0</span>
+          </button>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-label">Build</div>
+          <button type="button" class="nav-item" data-nav="settings">
+            <span class="nav-lhs" data-ico="settings">Mod Settings</span>
+          </button>
+          <button type="button" class="nav-item" data-nav="package">
+            <span class="nav-lhs" data-ico="folder">Package Files</span>
+          </button>
+        </div>
+      </aside>
+
+      <main class="main-stage" id="main-stage"></main>
+    </div>
+
+    <footer class="statusbar">
+      <span id="sb-left">Target: Input/Packages/my_fbw_mod/</span>
+      <div class="sb-right-group">
+        <span id="sb-right">base + xar catalog loaded</span>
+        <span class="sb-sep">|</span>
+        <span class="sb-credit">Made by RTOmega</span>
+      </div>
+    </footer>
+  </div>
+
+  <div id="modal-host"></div>
+  <div id="toast-host"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
